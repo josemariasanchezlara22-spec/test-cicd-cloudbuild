@@ -5,6 +5,7 @@ This project demonstrates a complete CI/CD pipeline for a FastAPI application us
 ## Table of Contents
 
 - [Prerequisites](#prerequisites)
+- [Prerequisites](#prerequisites)
 - [Architecture](#architecture)
 - [Setup Instructions](#setup-instructions)
   - [0. Configure GitHub Credentials](#0-configure-github-credentials)

@@ -25,6 +25,7 @@ def insert_bigquery():
         source_format=bigquery.SourceFormat.CSV,
         skip_leading_rows=1,
     )
+    #nuevo cambio
     uri = f"gs://{GCS_BUCKET_NAME}/{GCS_CSV_FILE_PATH}"
     load_job = big_query_client.load_table_from_uri(
         uri, table_id, job_config=job_config
